@@ -1,0 +1,26 @@
+.calls-container{
+    width: 100%;
+    height: 100vh;
+}
+
+.calls-body{
+    display: flex;
+    width: 100%;
+    height: 94%;
+    flex: 1;
+}
+
+.calls-sidebar{
+    display:flex ;
+    flex: 1;
+}
+
+.calls-leftFolder{
+    display: flex;
+    flex: 3;
+}
+
+.calls-rightFolder{
+    display: flex;
+    flex: 11;
+}
